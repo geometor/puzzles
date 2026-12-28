@@ -1,0 +1,42 @@
+puzzle: 01_archimedes_twin_circles
+title: Archimedes' Twin Circles of the Arbelos
+subtitle: Book of Lemmas, Prop. 5 — Zero-Trig Construction
+source: "#Igor Tigerrr #4252"
+svg: ../../docsrc/_static/figures/01_archimedes_twin_circles.svg
+card: ../../docsrc/_static/cards/01_archimedes_twin_circles.png
+field: Q(sqrt(2), sqrt(3))
+
+=== analysis ===
+[bell:puzzle]
+[screen: show: P_0 D P_1 / P_0 P_1 / omega_1 omega_2 omega / D C / A B]
+say: Given three tangent semicircles and the perpendicular divider D C, prove that circles A and B are equal.
+[sfx:equal]
+say: Most proofs jump straight to algebra or trig. We'll construct both circles purely with compass and straightedge—zero decimals, zero trig, zero compass transfers.
+
+=== construction ===
+[bell:construction]
+[screen: show: P_0 D P_1 / P_0 P_1 / O_1 O_2 O omega_1 omega_2 omega]
+[sfx:circle]
+say: Start by bisecting P-zero D, D P-one, and P-zero P-one to draw all three semicircles.
+[screen: show: + K_1 K_2 / O_1 K_1 / / O_2 K_2 / / D C / C]
+[sfx:segment]
+say: Erect the perpendicular divider D C at D, and raise the vertical zeniths K-one and K-two.
+[screen: show: + / O_1 K_2 / / O_2 K_1 / H | active: / O_1 K_2 / / O_2 K_1 / H]
+[sfx:intersect]
+say: Here is the key move. Cross O-one K-two and O-two K-one. Both lines strike the divider at the exact same height H—the harmonic radius r-one r-two over r-one plus r-two.
+[screen: show: + gamma_r M_A M_B | active: gamma_r M_A M_B]
+[sfx:circle]
+say: Draw circle D through H to transfer that exact radius onto the baseline at M-A and M-B.
+[screen: show: + alpha / M_A C_A / C_A beta / M_B C_B / C_B | active: alpha beta]
+[sfx:circle]
+say: Now swing two arcs—O-one through M-B, and O-two through M-A. They intersect the verticals at the exact centers of A and B.
+[screen: show: + A B | active: A B]
+[sfx:qed]
+say: Both circles drop straight into place—exact tangency on all six contacts.
+
+=== demonstration ===
+[bell:insight]
+[screen: show: * | equal: A B]
+say: For r-one equal to 1 and r-two equal to 2, both radii equal exactly two-thirds—and symbolically, the formula is symmetric in r-one and r-two for every positive pair.
+[sfx:qed]
+say: Classical lineage: Archimedes' Book of Lemmas, Proposition 5—explore the interactive proof and live construction at geometor dot com.

@@ -1,0 +1,45 @@
+{
+  "catalog": "puzzles",
+  "title": "GEOMETOR Puzzles",
+  "entries": [
+    {
+      "id": "01_archimedes_twin_circles",
+      "chapter": "implicit-tangency",
+      "title": "Archimedes' Twin Circles of the Arbelos",
+      "source_locus": "#Igor Tigerrr #4252 (Archimedes, Book of Lemmas, Prop. 5)",
+      "archetype": "Implicit Tangency — Analysis to Crossed-Ladders Synthesis",
+      "field": "Q(sqrt(2), sqrt(3))",
+      "status": "verified",
+      "figure": "docsrc/_static/figures/01_archimedes_twin_circles.svg",
+      "card": "docsrc/_static/cards/01_archimedes_twin_circles.png",
+      "log_entry": "docsrc/log/26.362-01-archimedes-twin-circles/index.rst",
+      "video_script": "videos/01_archimedes_twin_circles/script.scr"
+    },
+    {
+      "id": "02_median_foot",
+      "chapter": "hidden-angle-area",
+      "title": "Median Foot & Tangent Circumcircle",
+      "source_locus": "#Igor Tigerrr #4251",
+      "archetype": "Hidden Angle / Area — End-to-Start Radical Axis",
+      "field": "Q",
+      "status": "verified",
+      "figure": "docsrc/_static/figures/02_median_foot.svg",
+      "card": "docsrc/_static/cards/02_median_foot.png",
+      "log_entry": "docsrc/log/26.362-02-median-foot/index.rst",
+      "video_script": ""
+    },
+    {
+      "id": "03_square_semicircles",
+      "chapter": "curvilinear-area",
+      "title": "Two Reflections, Zero Pi",
+      "source_locus": "Classic 10x10 square with two adjacent semicircles",
+      "archetype": "Curvilinear Area — Mirror Reflection Dissection",
+      "field": "Z",
+      "status": "verified",
+      "figure": "docsrc/_static/figures/03_square_semicircles.svg",
+      "card": "docsrc/_static/cards/03_square_semicircles.png",
+      "log_entry": "docsrc/log/26.362-03-square-semicircles/index.rst",
+      "video_script": ""
+    }
+  ]
+}

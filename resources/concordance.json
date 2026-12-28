@@ -1,0 +1,71 @@
+{
+  "catalog": "puzzles",
+  "schema_version": "geometor.concordance.v2",
+  "links": [
+    {
+      "puzzle_id": "01_archimedes_twin_circles",
+      "classical_lineage": [
+        {
+          "repo": "archimedes",
+          "locus": "book_of_lemmas/prop_05",
+          "canonical_id": "LA.5",
+          "url": "https://geometor.github.io/archimedes/book_of_lemmas/prop_05.html",
+          "why": "Archimedes proves the twin circles equal via homothetic collinearities (Prop. 1) and the orthocenter of triangle ABK; our puzzle solution adds a zero-transfer compass-and-straightedge construction using crossed ladders."
+        },
+        {
+          "repo": "pappus",
+          "locus": "synagoge/book_04/prop_14_18_arbelos",
+          "canonical_id": "IV.14-18",
+          "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/",
+          "why": "Extends the arbelos twin circles to the infinite tangent Pappus circle chain."
+        },
+        {
+          "repo": "wildberger",
+          "locus": "harmonic-radius",
+          "canonical_id": "RT",
+          "why": "The twin-circle radius obeys the rational harmonic invariant 1/r = 1/r1 + 1/r2 over Q with zero square roots."
+        }
+      ]
+    },
+    {
+      "puzzle_id": "02_median_foot",
+      "classical_lineage": [
+        {
+          "repo": "euclid",
+          "locus": "book_03/prop_31",
+          "canonical_id": "III.31",
+          "why": "Right angle subtended by diameter OB places interior point P on the Thales circle omega_OB."
+        },
+        {
+          "repo": "euclid",
+          "locus": "book_03/prop_32",
+          "canonical_id": "III.32",
+          "why": "Converse tangent-chord theorem makes OA tangent to circumcircle (PAB) at A."
+        },
+        {
+          "repo": "euclid",
+          "locus": "book_03/prop_36",
+          "canonical_id": "III.36",
+          "why": "Power of a Point along radical axis BP yields NA^2 = NP * NB = NO^2, proving N is the midpoint of OA."
+        }
+      ]
+    },
+    {
+      "puzzle_id": "03_square_semicircles",
+      "classical_lineage": [
+        {
+          "repo": "euclid",
+          "locus": "book_01/prop_10",
+          "canonical_id": "I.10",
+          "why": "Bisecting all four sides constructs the orthogonal symmetry midlines dividing the square into four equal quadrants."
+        },
+        {
+          "repo": "euclid",
+          "locus": "book_01/prop_46",
+          "canonical_id": "I.46",
+          "why": "Constructs the exact square ABCD purely by compass and straightedge."
+        }
+      ]
+    }
+  ]
+}

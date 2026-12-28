@@ -1,0 +1,44 @@
+# Python packaging & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info
+*.egg-info/
+
+# Virtual environments & tool caches
+.venv
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Sphinx & Publish build artifacts
+docs/
+docsrc/modules/api/
+docsrc/_static/social/*.png.sha
+.doctrees/
+docsrc/.doctrees/
+
+# Archival reference PDFs & raster folio scans (never tracked in git)
+*.pdf
+resources/**/scans/*.png
+resources/**/scans/*.jpg
+resources/**/scans/*.tif
+
+# Studio Tier-2 local binary media masters (archived via rclone to gdrive:PHOTON-MEDIA)
+videos/**/*.mp4
+videos/**/*.wav
+videos/**/.tts_cache/
+videos/**/*_thumb.png
+videos/**/*_thumb.jpg
+videos/**/concat.txt
+
+# Editor & OS scratch files
+*.swp
+.DS_Store
+.ipynb_checkpoints/
+scratch/
