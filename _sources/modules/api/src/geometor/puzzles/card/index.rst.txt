@@ -1,0 +1,81 @@
+src.geometor.puzzles.card
+=========================
+
+.. py:module:: src.geometor.puzzles.card
+
+.. autoapi-nested-parse::
+
+   Shared 1600x900 obsidian dark-mode proof card builder and Chromium capture.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.card.CARD_WIDTH
+   src.geometor.puzzles.card.CARD_HEIGHT
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.card.render_proof_card_html
+   src.geometor.puzzles.card.capture_card_png
+
+
+Module Contents
+---------------
+
+.. py:data:: CARD_WIDTH
+   :value: 1600
+
+
+.. py:data:: CARD_HEIGHT
+   :value: 900
+
+
+.. py:function:: render_proof_card_html(*, page_title: str, kicker: str, title_html: str, subtitle_html: str, badge_html: str, svg_markup: str, svg_css_overrides: str, sidebar_html: str, footer_formula_html: str, footer_brand_html: str, badge_color: str = '#e8b85a', badge_bg: str = 'rgba(232, 184, 90, 0.10)', badge_border: str = 'rgba(232, 184, 90, 0.42)', stage_glow_css: str = 'radial-gradient(circle at 38% 44%, rgba(232, 184, 90, 0.055), transparent 58%),\n      radial-gradient(circle at 75% 30%, rgba(94, 194, 126, 0.045), transparent 50%),', sidebar_width_px: int = 405) -> str
+
+   Wrap a canonical Explorer SVG inside the GEOMETOR 1600x900 proof card layout.
+
+   :param page_title: HTML ``<title>`` value.
+   :param kicker: Small uppercase kicker label above the card title.
+   :param title_html: Main card heading markup.
+   :param subtitle_html: Muted inline subtitle beside the heading.
+   :param badge_html: Right-hand status badge markup.
+   :param svg_markup: Raw SVG XML produced by :func:`geometor.explorer.render.write_model_svg`.
+   :param svg_css_overrides: Per-puzzle CSS rules targeting the embedded SVG classes.
+   :param sidebar_html: Inner HTML for the right-hand explanation/witness panels.
+   :param footer_formula_html: Left-aligned footer equation markup.
+   :param footer_brand_html: Right-aligned brand/credit markup.
+   :param badge_color: Badge foreground color.
+   :param badge_bg: Badge background fill.
+   :param badge_border: Badge border color.
+   :param stage_glow_css: Subtle radial background gradients.
+   :param sidebar_width_px: Pixel width of the right-hand sidebar column.
+
+   :returns: Complete standalone HTML document string.
+
+
+.. py:function:: capture_card_png(html_path: pathlib.Path, png_path: pathlib.Path, *, width: int = CARD_WIDTH, height: int = CARD_HEIGHT, wait_ms: int = 800) -> pathlib.Path
+
+   Rasterize a proof card HTML document to exact ``width x height`` PNG.
+
+   Uses ``photon_platform.studio.capture.capture_html_viewport`` directly when
+   importable, otherwise delegates cleanly to the Studio venv Python.
+
+   :param html_path: Source HTML file path.
+   :param png_path: Destination PNG path.
+   :param width: Output pixel width.
+   :param height: Output pixel height.
+   :param wait_ms: Chromium settle delay in milliseconds.
+
+   :returns: Resolved path to the generated PNG file.
+
+   :raises RuntimeError: If neither local import nor Studio venv capture succeeds.
+
+

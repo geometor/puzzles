@@ -1,0 +1,51 @@
+src.geometor.puzzles.solutions.p03_square_semicircles
+=====================================================
+
+.. py:module:: src.geometor.puzzles.solutions.p03_square_semicircles
+
+.. autoapi-nested-parse::
+
+   Puzzle #03: Two Reflections, Zero Pi — Square & Adjacent Semicircles.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.solutions.p03_square_semicircles.SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.solutions.p03_square_semicircles.build_model
+   src.geometor.puzzles.solutions.p03_square_semicircles.render
+   src.geometor.puzzles.solutions.p03_square_semicircles.verify
+
+
+Module Contents
+---------------
+
+.. py:data:: SLUG
+   :value: '03_square_semicircles'
+
+
+.. py:function:: build_model() -> tuple[geometor.model.Model, dict[str, Any]]
+
+   Construct the 10x10 square, orthogonal midlines, and two adjacent semicircles.
+
+
+.. py:function:: render(*, figures_dir: pathlib.Path | None = None, cards_dir: pathlib.Path | None = None, capture_png: bool = True) -> dict[str, pathlib.Path]
+
+   Export canonical Explorer SVG and 1600x900 dark-mode proof card PNG.
+
+
+.. py:function:: verify() -> dict[str, Any]
+
+   Verify Z^2 purity, intersections, zero-pi dissection, and inclusion-exclusion check.
+
+

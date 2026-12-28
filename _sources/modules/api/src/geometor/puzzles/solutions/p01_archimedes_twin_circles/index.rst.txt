@@ -1,0 +1,51 @@
+src.geometor.puzzles.solutions.p01_archimedes_twin_circles
+==========================================================
+
+.. py:module:: src.geometor.puzzles.solutions.p01_archimedes_twin_circles
+
+.. autoapi-nested-parse::
+
+   Puzzle #01: Archimedes' Twin Circles of the Arbelos (Book of Lemmas, Prop. 5).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.solutions.p01_archimedes_twin_circles.SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.solutions.p01_archimedes_twin_circles.build_model
+   src.geometor.puzzles.solutions.p01_archimedes_twin_circles.render
+   src.geometor.puzzles.solutions.p01_archimedes_twin_circles.verify
+
+
+Module Contents
+---------------
+
+.. py:data:: SLUG
+   :value: '01_archimedes_twin_circles'
+
+
+.. py:function:: build_model() -> tuple[geometor.model.Model, dict[str, Any]]
+
+   Construct Archimedes' Twin Circles using pure compass and straightedge.
+
+
+.. py:function:: render(*, figures_dir: pathlib.Path | None = None, cards_dir: pathlib.Path | None = None, capture_png: bool = True) -> dict[str, pathlib.Path]
+
+   Export canonical Explorer SVG and 1600x900 dark-mode proof card PNG.
+
+
+.. py:function:: verify() -> dict[str, Any]
+
+   Verify exact zero-float coordinates, all 6 tangencies, and generic L2 identity.
+
+

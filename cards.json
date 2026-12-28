@@ -1,0 +1,490 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "puzzles",
+    "repo_name": "puzzles",
+    "title": "GEOMETOR Puzzles",
+    "base_url": "https://geometor.github.io/puzzles",
+    "github_url": "https://github.com/geometor/puzzles",
+    "emblem": "https://geometor.github.io/puzzles/_static/logo.png"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/puzzles/about/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Exact symbolic compass-and-straightedge geometry puzzles, zero-trig proofs, and step-by-step video studies.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/puzzles/bibliography.html",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "phi ARCHITECT, GEOMETOR Puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-primary-work"
+      ]
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "Puzzle Archetypes",
+      "url": "https://geometor.github.io/puzzles/catalog/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Every puzzle solved in geometor/puzzles is verified in exact SymPy / geometor.model algebra (zero floats, zero trig functions), rendered to a canonical 5-layer Explorer SVG and 1600×900 dark-mode proof card, and archived as a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Puzzle Archetypes",
+      "facets": {
+        "author": "phi ARCHITECT"
+      },
+      "labels": [
+        "puzzles-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/puzzles/changelog.html",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Initialized geometor.puzzles (catalog archetype, Tier 1 shared .venv -> ../.venv) via clerk init.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://geometor.github.io/puzzles/connect.html",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/puzzles/demos/demo.html",
+      "kicker": "GEOMETOR • puzzles",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/puzzles/demos/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/puzzles/glossary.html",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Open-source scholarly and symbolic engineering workspace containing geometor.puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "GEOMETOR Puzzles",
+      "url": "https://geometor.github.io/puzzles/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Grounded in GEOMETOR Puzzles (phi ARCHITECT), this mathematical catalog models geometric structures as atomic, composable constructions in exact SymPy algebra—connecting symbolic synthesis directly to the historical treatises of the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image": "https://geometor.github.io/puzzles/_static/cards/01_archimedes_twin_circles.png",
+      "image_thumb": "https://geometor.github.io/puzzles/_thumbs/01_archimedes_twin_circles_thumb_714edbde1c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/puzzles/_thumbs/01_archimedes_twin_circles_hero_7ce0dbeb26.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "Archimedes' Twin Circles of the Arbelos — pure compass and straightedge proof card"
+    },
+    "log/26.362-000000/index": {
+      "id": "log/26.362-000000/index",
+      "docname": "log/26.362-000000/index",
+      "type": "log",
+      "title": "Initialize puzzles (catalog)",
+      "url": "https://geometor.github.io/puzzles/log/26.362-000000/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Initialized geometor.puzzles (catalog archetype) via clerk init: Exact symbolic compass-and-straightedge geometry puzzles, zero-trig proofs, and step-by-step video studies.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Initialize puzzles (catalog)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.362-000000",
+        "tags": [
+          "init",
+          "catalog"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/26.362-01-archimedes-twin-circles/index": {
+      "id": "log/26.362-01-archimedes-twin-circles/index",
+      "docname": "log/26.362-01-archimedes-twin-circles/index",
+      "type": "log",
+      "title": "#01 — Archimedes’ Twin Circles (Zero Trig)",
+      "url": "https://geometor.github.io/puzzles/log/26.362-01-archimedes-twin-circles/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Pure compass-and-straightedge construction of Archimedes’ Twin Circles using crossed ladders and zero compass transfers — zero trig, zero floats, verified for all positive radii.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image": "https://geometor.github.io/puzzles/_static/cards/01_archimedes_twin_circles.png",
+      "image_thumb": "https://geometor.github.io/puzzles/_thumbs/01_archimedes_twin_circles_thumb_714edbde1c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/puzzles/_thumbs/01_archimedes_twin_circles_hero_7ce0dbeb26.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "#01 — Archimedes’ Twin Circles (Zero Trig)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-010000",
+        "tags": [
+          "archimedes",
+          "arbelos",
+          "twin-circles",
+          "compass-and-straightedge",
+          "zero-trig",
+          "harmonic-mean"
+        ],
+        "categories": [
+          "puzzle",
+          "implicit-tangency"
+        ]
+      }
+    },
+    "log/26.362-02-median-foot/index": {
+      "id": "log/26.362-02-median-foot/index",
+      "docname": "log/26.362-02-median-foot/index",
+      "type": "log",
+      "title": "#02 — Median Foot & Tangent Circumcircle (Pure Q²)",
+      "url": "https://geometor.github.io/puzzles/log/26.362-02-median-foot/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Working end-to-start reveals OA is tangent to circumcircle (PAB), forcing BP to bisect OA by Power of a Point — every point lands in pure Q^2 with zero trig.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image": "https://geometor.github.io/puzzles/_static/cards/02_median_foot.png",
+      "image_thumb": "https://geometor.github.io/puzzles/_thumbs/02_median_foot_thumb_8f3eb76ed5.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/puzzles/_thumbs/02_median_foot_hero_9afc7d414a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "#02 — Median Foot & Tangent Circumcircle (Pure Q²)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-020000",
+        "tags": [
+          "radical-axis",
+          "power-of-a-point",
+          "thales-circle",
+          "rational-trigonometry",
+          "zero-trig"
+        ],
+        "categories": [
+          "puzzle",
+          "hidden-angle-area"
+        ]
+      }
+    },
+    "log/26.362-03-square-semicircles/index": {
+      "id": "log/26.362-03-square-semicircles/index",
+      "docname": "log/26.362-03-square-semicircles/index",
+      "type": "log",
+      "title": "#03 — Two Reflections, Zero π (Z²)",
+      "url": "https://geometor.github.io/puzzles/log/26.362-03-square-semicircles/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Two mirror reflections across the orthogonal midlines of a 10×10 square fill exactly two quadrants — 50 cm² without ever invoking π or trig.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image": "https://geometor.github.io/puzzles/_static/cards/03_square_semicircles.png",
+      "image_thumb": "https://geometor.github.io/puzzles/_thumbs/03_square_semicircles_thumb_7b36d5780d.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/puzzles/_thumbs/03_square_semicircles_hero_6c3cf26f9f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "#03 — Two Reflections, Zero π (Z²)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-030000",
+        "tags": [
+          "dissection",
+          "reflection",
+          "symmetry",
+          "zero-pi",
+          "zero-trig",
+          "pure-integers"
+        ],
+        "categories": [
+          "puzzle",
+          "curvilinear-area"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/puzzles/log/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Chronological development and research log for geometor.puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image": "https://geometor.github.io/puzzles/_static/cards/01_archimedes_twin_circles.png",
+      "image_thumb": "https://geometor.github.io/puzzles/_thumbs/01_archimedes_twin_circles_thumb_714edbde1c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/puzzles/_thumbs/01_archimedes_twin_circles_hero_7ce0dbeb26.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "Archimedes' Twin Circles of the Arbelos — pure compass and straightedge proof card"
+    },
+    "modules/api/src/geometor/puzzles/__main__/index": {
+      "id": "modules/api/src/geometor/puzzles/__main__/index",
+      "docname": "modules/api/src/geometor/puzzles/__main__/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.__main__",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/__main__/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Package entry point for python -m geometor.puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.__main__"
+    },
+    "modules/api/src/geometor/puzzles/app/index": {
+      "id": "modules/api/src/geometor/puzzles/app/index",
+      "docname": "modules/api/src/geometor/puzzles/app/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.app",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/app/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Command-line interface for geometor.puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.app"
+    },
+    "modules/api/src/geometor/puzzles/card/index": {
+      "id": "modules/api/src/geometor/puzzles/card/index",
+      "docname": "modules/api/src/geometor/puzzles/card/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.card",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/card/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Shared 1600x900 obsidian dark-mode proof card builder and Chromium capture.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.card"
+    },
+    "modules/api/src/geometor/puzzles/catalog/index": {
+      "id": "modules/api/src/geometor/puzzles/catalog/index",
+      "docname": "modules/api/src/geometor/puzzles/catalog/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.catalog",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/catalog/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.catalog"
+    },
+    "modules/api/src/geometor/puzzles/helpers/index": {
+      "id": "modules/api/src/geometor/puzzles/helpers/index",
+      "docname": "modules/api/src/geometor/puzzles/helpers/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.helpers",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/helpers/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Shared exact compass-and-straightedge helpers and puzzle registry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.helpers"
+    },
+    "modules/api/src/geometor/puzzles/index": {
+      "id": "modules/api/src/geometor/puzzles/index",
+      "docname": "modules/api/src/geometor/puzzles/index",
+      "type": "article",
+      "title": "src.geometor.puzzles",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Public package interface for geometor.puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles"
+    },
+    "modules/api/src/geometor/puzzles/render/index": {
+      "id": "modules/api/src/geometor/puzzles/render/index",
+      "docname": "modules/api/src/geometor/puzzles/render/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.render",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/render/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Batch verification and asset renderer for all registered puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.render"
+    },
+    "modules/api/src/geometor/puzzles/solutions/index": {
+      "id": "modules/api/src/geometor/puzzles/solutions/index",
+      "docname": "modules/api/src/geometor/puzzles/solutions/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.solutions",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/solutions/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Registered exact symbolic geometry puzzle solutions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.solutions"
+    },
+    "modules/api/src/geometor/puzzles/solutions/p01_archimedes_twin_circles/index": {
+      "id": "modules/api/src/geometor/puzzles/solutions/p01_archimedes_twin_circles/index",
+      "docname": "modules/api/src/geometor/puzzles/solutions/p01_archimedes_twin_circles/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.solutions.p01_archimedes_twin_circles",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/solutions/p01_archimedes_twin_circles/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Puzzle #01: Archimedes’ Twin Circles of the Arbelos (Book of Lemmas, Prop. 5).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.solutions.p01_archimedes_twin_circles"
+    },
+    "modules/api/src/geometor/puzzles/solutions/p02_median_foot/index": {
+      "id": "modules/api/src/geometor/puzzles/solutions/p02_median_foot/index",
+      "docname": "modules/api/src/geometor/puzzles/solutions/p02_median_foot/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.solutions.p02_median_foot",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/solutions/p02_median_foot/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Puzzle #02: Median Foot & Tangent Circumcircle (Igor Tigerrr #4251).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.solutions.p02_median_foot"
+    },
+    "modules/api/src/geometor/puzzles/solutions/p03_square_semicircles/index": {
+      "id": "modules/api/src/geometor/puzzles/solutions/p03_square_semicircles/index",
+      "docname": "modules/api/src/geometor/puzzles/solutions/p03_square_semicircles/index",
+      "type": "article",
+      "title": "src.geometor.puzzles.solutions.p03_square_semicircles",
+      "url": "https://geometor.github.io/puzzles/modules/api/src/geometor/puzzles/solutions/p03_square_semicircles/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Puzzle #03: Two Reflections, Zero Pi — Square & Adjacent Semicircles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "src.geometor.puzzles.solutions.p03_square_semicircles"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/puzzles/modules/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "API summary for geometor.puzzles:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Modules"
+    },
+    "persons": {
+      "id": "persons",
+      "docname": "persons",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/puzzles/persons.html",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Primary author associated with GEOMETOR Puzzles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "People",
+      "labels": [
+        "persons",
+        "person-primary-author"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/puzzles/sources/",
+      "kicker": "GEOMETOR • puzzles",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/puzzles/todos/",
+      "kicker": "GEOMETOR • puzzles",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://geometor.github.io/puzzles/usage/",
+      "kicker": "GEOMETOR • puzzles",
+      "description": "Run the puzzles command-line interface or verify the repository locally with uv on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/puzzles/_static/logo.png",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-primary-work": "bibliography",
+    "puzzles-catalog": "catalog/index",
+    "persons": "persons",
+    "person-primary-author": "persons",
+    "sources": "sources/index"
+  }
+}

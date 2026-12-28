@@ -1,0 +1,33 @@
+src.geometor.puzzles.render
+===========================
+
+.. py:module:: src.geometor.puzzles.render
+
+.. autoapi-nested-parse::
+
+   Batch verification and asset renderer for all registered puzzles.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.render.verify_all_puzzles
+   src.geometor.puzzles.render.build_all_assets
+
+
+Module Contents
+---------------
+
+.. py:function:: verify_all_puzzles() -> dict[str, dict[str, Any]]
+
+   Run exact verification for every registered puzzle solution.
+
+
+.. py:function:: build_all_assets(*, figures_dir: pathlib.Path | None = None, cards_dir: pathlib.Path | None = None, capture_png: bool = True) -> dict[str, dict[str, pathlib.Path]]
+
+   Render canonical SVGs and 1600x900 proof card PNGs for all registered puzzles.
+
+

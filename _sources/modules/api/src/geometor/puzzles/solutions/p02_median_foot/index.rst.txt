@@ -1,0 +1,51 @@
+src.geometor.puzzles.solutions.p02_median_foot
+==============================================
+
+.. py:module:: src.geometor.puzzles.solutions.p02_median_foot
+
+.. autoapi-nested-parse::
+
+   Puzzle #02: Median Foot & Tangent Circumcircle (Igor Tigerrr #4251).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.solutions.p02_median_foot.SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.solutions.p02_median_foot.build_model
+   src.geometor.puzzles.solutions.p02_median_foot.render
+   src.geometor.puzzles.solutions.p02_median_foot.verify
+
+
+Module Contents
+---------------
+
+.. py:data:: SLUG
+   :value: '02_median_foot'
+
+
+.. py:function:: build_model() -> tuple[geometor.model.Model, dict[str, Any]]
+
+   Construct the exact median-foot witness (a=2, b=4) over pure Q^2.
+
+
+.. py:function:: render(*, figures_dir: pathlib.Path | None = None, cards_dir: pathlib.Path | None = None, capture_png: bool = True) -> dict[str, pathlib.Path]
+
+   Export canonical Explorer SVG and 1600x900 dark-mode proof card PNG.
+
+
+.. py:function:: verify() -> dict[str, Any]
+
+   Verify exact Q^2 witness, tangency, Power of a Point, and generic L2 proof.
+
+

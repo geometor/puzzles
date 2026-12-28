@@ -1,0 +1,307 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>#02 — Median Foot &amp; Tangent Circumcircle (Pure Q²) — GEOMETOR Puzzles • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/puzzles/log/26.362-02-median-foot/" />
+  <meta name="description" content="Working end-to-start reveals OA is tangent to circumcircle (PAB), forcing BP to bisect OA by Power of a Point — every point lands in pure Q^2 with zero trig." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="#02 — Median Foot &amp; Tangent Circumcircle (Pure Q²) — GEOMETOR Puzzles • GEOMETOR" />
+  <meta property="og:description" content="Working end-to-start reveals OA is tangent to circumcircle (PAB), forcing BP to bisect OA by Power of a Point — every point lands in pure Q^2 with zero trig." />
+  <meta property="og:url" content="https://geometor.github.io/puzzles/log/26.362-02-median-foot/" />
+  <meta property="og:image" content="https://geometor.github.io/puzzles/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="GEOMETOR Puzzles — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="#02 — Median Foot &amp; Tangent Circumcircle (Pure Q²) — GEOMETOR Puzzles • GEOMETOR" />
+  <meta name="twitter:description" content="Working end-to-start reveals OA is tangent to circumcircle (PAB), forcing BP to bisect OA by Power of a Point — every point lands in pure Q^2 with zero trig." />
+  <meta name="twitter:image" content="https://geometor.github.io/puzzles/_static/logo.png" />
+  <meta name="twitter:image:alt" content="GEOMETOR Puzzles — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=13d04dd5" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR puzzles"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">puzzles</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../catalog/index.html"  >Archetypes</a>
+        </li>
+        <li>
+          <a href="../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Log</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">#02</span>
+          </nav>
+          <div class="book-provenance-badges">
+            <span class="book-badge canonical-badge">26.362-020000</span>
+          </div>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../26.362-03-square-semicircles/index.html" title="#03 — Two Reflections, Zero π (Z²)">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../26.362-01-archimedes-twin-circles/index.html" title="#01 — Archimedes’ Twin Circles (Zero Trig)"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="median-foot-tangent-circumcircle-pure-q2">
+        <h1>#02 — Median Foot &amp; Tangent Circumcircle (Pure Q²)<a class="headerlink" href="#median-foot-tangent-circumcircle-pure-q2" title="Link to this heading">¶</a></h1>
+        <img alt="Median Foot &amp; Tangent Circumcircle — pure compass and straightedge proof card" class="align-center" src="../../_images/02_median_foot.png" />
+        <section class="level-2" id="the-puzzle-source">
+        <h2>The Puzzle &amp; Source<a class="headerlink" href="#the-puzzle-source" title="Link to this heading">¶</a></h2>
+        <p><strong>Source</strong>: <code class="docutils literal notranslate"><span class="pre">#Igor</span> <span class="pre">Tigerrr</span> <span class="pre">#4251</span></code>.</p>
+        <p>Given right triangle <span class="math notranslate nohighlight">\(OAB\)</span> with right angle at <span class="math notranslate nohighlight">\(O\)</span> and legs <span class="math notranslate nohighlight">\(OA = a\)</span>, <span class="math notranslate nohighlight">\(OB = b\)</span>, place interior point <span class="math notranslate nohighlight">\(P\)</span> such that <span class="math notranslate nohighlight">\(\angle OPB = 90^\circ\)</span> and <span class="math notranslate nohighlight">\(\angle OAP = \angle PBA\)</span>. <strong>Prove</strong>:</p>
+        <div class="math notranslate nohighlight">
+        \[\operatorname{Area}(\triangle PAB) = \frac{a b^3}{a^2 + 4b^2}.\]</div>
+        </section>
+        <section class="level-2" id="end-start-analysis-radical-axis">
+        <h2>End → Start Analysis (Radical Axis)<a class="headerlink" href="#end-start-analysis-radical-axis" title="Link to this heading">¶</a></h2>
+        <p>Working <em>backward</em> from the assumed point <span class="math notranslate nohighlight">\(P\)</span>:</p>
+        <ol class="arabic simple">
+        <li><p>Since <span class="math notranslate nohighlight">\(\angle OAP = \angle PBA\)</span>, the converse tangent-chord theorem (<strong>Euclid III.32</strong>) makes line <span class="math notranslate nohighlight">\(OA\)</span> <strong>tangent to circumcircle :math:`(PAB)` at :math:`A`</strong>.</p></li>
+        <li><p>Since <span class="math notranslate nohighlight">\(\angle OPB = 90^\circ\)</span>, <span class="math notranslate nohighlight">\(P\)</span> lies on the <strong>Thales circle :math:`omega_{OB}`</strong> on diameter <span class="math notranslate nohighlight">\(OB\)</span> (<strong>Euclid III.31</strong>), which is <strong>tangent to :math:`OA` at :math:`O`</strong>.</p></li>
+        <li><p>Extend <span class="math notranslate nohighlight">\(BP\)</span> to cut <span class="math notranslate nohighlight">\(OA\)</span> at <span class="math notranslate nohighlight">\(N\)</span>. Line <span class="math notranslate nohighlight">\(BP\)</span> is the <strong>radical axis</strong> of <span class="math notranslate nohighlight">\(\omega_{OB}\)</span> and <span class="math notranslate nohighlight">\((PAB)\)</span>, so by <strong>Euclid III.36</strong> (Power of a Point):</p></li>
+        </ol>
+        <div class="math notranslate nohighlight">
+        \[NA^2 = NP \cdot NB = NO^2 \implies N \text{ is the exact midpoint of } OA.\]</div>
+        <p>Therefore <span class="math notranslate nohighlight">\(P\)</span> is simply the foot of the perpendicular from <span class="math notranslate nohighlight">\(O\)</span> onto median <span class="math notranslate nohighlight">\(BN\)</span>. Since <span class="math notranslate nohighlight">\(\triangle PAB\)</span> and <span class="math notranslate nohighlight">\(\triangle NAB\)</span> share the same altitude from <span class="math notranslate nohighlight">\(A\)</span> onto <span class="math notranslate nohighlight">\(BN\)</span>:</p>
+        <div class="math notranslate nohighlight">
+        \[\operatorname{Area}(\triangle PAB)
+        = \operatorname{Area}(\triangle NAB) \cdot \frac{PB}{NB}
+        = \frac{ab}{4} \cdot \frac{OB^2}{BN^2}
+        = \frac{ab}{4} \cdot \frac{b^2}{(a/2)^2 + b^2}
+        = \frac{a b^3}{a^2 + 4b^2}.\]</div>
+        </section>
+        <section class="level-2" id="pure-compass-straightedge-synthesis-geometor-model">
+        <h2>Pure Compass &amp; Straightedge Synthesis (<code class="docutils literal notranslate"><span class="pre">geometor.model</span></code>)<a class="headerlink" href="#pure-compass-straightedge-synthesis-geometor-model" title="Link to this heading">¶</a></h2>
+        <p>Implemented in <code class="docutils literal notranslate"><span class="pre">src/geometor/puzzles/solutions/p02_median_foot.py</span></code> over pure <span class="math notranslate nohighlight">\(\mathbb{Q}^2\)</span>:</p>
+        <ol class="arabic simple">
+        <li><p><strong>Bisect :math:`OA`</strong> (Euclid I.10) to mark midpoint <span class="math notranslate nohighlight">\(N\)</span>.</p></li>
+        <li><p><strong>Draw median :math:`BN`</strong>, and bisect <span class="math notranslate nohighlight">\(OB\)</span> to find center <span class="math notranslate nohighlight">\(M\)</span>.</p></li>
+        <li><p><strong>Intersect :math:`BN` with Thales circle :math:`(M; O)`</strong> (other than <span class="math notranslate nohighlight">\(B\)</span>) to pinpoint <span class="math notranslate nohighlight">\(P\)</span> and shaded <span class="math notranslate nohighlight">\(\triangle PAB\)</span>.</p></li>
+        <li><p><strong>Proof Overlay</strong>: Construct the circumcircle <span class="math notranslate nohighlight">\((PAB)\)</span> purely via Euclid I.10/I.11 to verify its exact tangency to <span class="math notranslate nohighlight">\(OA\)</span> at <span class="math notranslate nohighlight">\(A\)</span>.</p></li>
+        </ol>
+        </section>
+        <section class="level-2" id="exact-symbolic-verification">
+        <h2>Exact Symbolic Verification<a class="headerlink" href="#exact-symbolic-verification" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>Witness</strong> (<span class="math notranslate nohighlight">\(a = 2, b = 4\)</span>, pure <span class="math notranslate nohighlight">\(\mathbb{Q}^2\)</span> — zero square roots):</p>
+        <ul>
+        <li><p><span class="math notranslate nohighlight">\(N = (1, 0)\)</span>, <span class="math notranslate nohighlight">\(M = (0, 2)\)</span>, <span class="math notranslate nohighlight">\(P = (16/17, 4/17)\)</span>, <span class="math notranslate nohighlight">\(C_{PAB} = (2, 5/2)\)</span></p></li>
+        <li><p>Spread <span class="math notranslate nohighlight">\(s(OAP) = s(PBA) = 4/85\)</span> (verified via <code class="docutils literal notranslate"><span class="pre">ProofMixin.assert_spread_equal</span></code>)</p></li>
+        <li><p>Power of a Point: <span class="math notranslate nohighlight">\(Q(N, P) \cdot Q(N, B) = (1/17) \cdot 17 = 1 = Q(N, A)^2\)</span></p></li>
+        <li><p>Tangency: <span class="math notranslate nohighlight">\(OA \cap (PAB) = [(2, 0)]\)</span></p></li>
+        <li><p>Area: <span class="math notranslate nohighlight">\(32/17 = \frac{2 \cdot 4^3}{2^2 + 4 \cdot 4^2}\)</span></p></li>
+        </ul>
+        </li>
+        <li><p><strong>Generic L2 Proof</strong> (<span class="math notranslate nohighlight">\(\forall a, b &gt; 0\)</span>): symbolic <span class="math notranslate nohighlight">\(P = \left(\frac{2ab^2}{a^2 + 4b^2}, \frac{a^2 b}{a^2 + 4b^2}\right)\)</span> satisfies <span class="math notranslate nohighlight">\(s(OP, PB) = 1\)</span>, <span class="math notranslate nohighlight">\(s(OAP) = s(PBA)\)</span>, and exact area <span class="math notranslate nohighlight">\(\frac{ab^3}{a^2 + 4b^2}\)</span>.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="classical-lineage-assets">
+        <h2>Classical Lineage &amp; Assets<a class="headerlink" href="#classical-lineage-assets" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>Euclid</strong>: <em>Elements</em> III.31 (Thales), III.32 (tangent-chord), III.36 (Power of a Point).</p></li>
+        <li><p><strong>Vector Figure</strong>: <code class="docutils literal notranslate"><span class="pre">docsrc/_static/figures/02_median_foot.svg</span></code></p></li>
+        </ul>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+
+        <div class="meta">
+          <span class="date">26.362-020000</span>
+          <span class="author">phi ARCHITECT</span>
+          <span class="category">
+            <a href="../../categories/puzzle.html">puzzle</a>
+            <a href="../../categories/hidden-angle-area.html">hidden-angle-area</a>
+          </span>
+          <span class="tags">
+            <a href="../../tags/radical-axis.html">radical-axis</a>
+            <a href="../../tags/power-of-a-point.html">power-of-a-point</a>
+            <a href="../../tags/thales-circle.html">thales-circle</a>
+            <a href="../../tags/rational-trigonometry.html">rational-trigonometry</a>
+            <a href="../../tags/zero-trig.html">zero-trig</a>
+          </span>
+        </div>
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../26.362-03-square-semicircles/index.html" title="#03 — Two Reflections, Zero π (Z²)">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../index.html">Log</a>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../26.362-01-archimedes-twin-circles/index.html" title="#01 — Archimedes’ Twin Circles (Zero Trig)"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../26.362-03-square-semicircles/index.html">#03 — Two Reflections, Zero π (Z²)</a></li>
+        <li><a href="#" class="is-active" aria-current="page" aria-selected="true">#02 — Median Foot & Tangent Circumcircle (Pure Q²)</a></li>
+        <li><a href="../26.362-01-archimedes-twin-circles/index.html">#01 — Archimedes’ Twin Circles (Zero Trig)</a></li>
+        <li><a href="../26.362-000000/index.html">Initialize puzzles (catalog)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/arbelos.html">arbelos</a></li>
+        <li><a href="../../tags/archimedes.html">archimedes</a></li>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/compass-and-straightedge.html">compass-and-straightedge</a></li>
+        <li><a href="../../tags/dissection.html">dissection</a></li>
+        <li><a href="../../tags/harmonic-mean.html">harmonic-mean</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/power-of-a-point.html">power-of-a-point</a></li>
+        <li><a href="../../tags/pure-integers.html">pure-integers</a></li>
+        <li><a href="../../tags/radical-axis.html">radical-axis</a></li>
+        <li><a href="../../tags/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../tags/reflection.html">reflection</a></li>
+        <li><a href="../../tags/symmetry.html">symmetry</a></li>
+        <li><a href="../../tags/thales-circle.html">thales-circle</a></li>
+        <li><a href="../../tags/twin-circles.html">twin-circles</a></li>
+        <li><a href="../../tags/zero-pi.html">zero-pi</a></li>
+        <li><a href="../../tags/zero-trig.html">zero-trig</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/curvilinear-area.html">curvilinear-area</a></li>
+        <li><a href="../../categories/hidden-angle-area.html">hidden-angle-area</a></li>
+        <li><a href="../../categories/implicit-tangency.html">implicit-tangency</a></li>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../categories/puzzle.html">puzzle</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../demos/index.html"  >Demos</a></li>
+        <li><a href="../../modules/index.html"  >Modules</a></li>
+        <li><a href="https://github.com/geometor/puzzles" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/puzzles/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

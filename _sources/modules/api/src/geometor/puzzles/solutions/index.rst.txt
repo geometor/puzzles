@@ -1,0 +1,22 @@
+src.geometor.puzzles.solutions
+==============================
+
+.. py:module:: src.geometor.puzzles.solutions
+
+.. autoapi-nested-parse::
+
+   Registered exact symbolic geometry puzzle solutions.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/puzzles/solutions/p01_archimedes_twin_circles/index
+   /modules/api/src/geometor/puzzles/solutions/p02_median_foot/index
+   /modules/api/src/geometor/puzzles/solutions/p03_square_semicircles/index
+
+

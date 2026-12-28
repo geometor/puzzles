@@ -1,0 +1,171 @@
+src.geometor.puzzles.helpers
+============================
+
+.. py:module:: src.geometor.puzzles.helpers
+
+.. autoapi-nested-parse::
+
+   Shared exact compass-and-straightedge helpers and puzzle registry.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.helpers.REPO_ROOT
+   src.geometor.puzzles.helpers.FIGURES_DIR
+   src.geometor.puzzles.helpers.CARDS_DIR
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.helpers.PuzzleSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.puzzles.helpers.assert_model_exact
+   src.geometor.puzzles.helpers.bisect_segment
+   src.geometor.puzzles.helpers.erect_perpendicular
+   src.geometor.puzzles.helpers.right_angle_glyph_svg
+   src.geometor.puzzles.helpers.puzzle_solution
+   src.geometor.puzzles.helpers.all_puzzles
+
+
+Module Contents
+---------------
+
+.. py:data:: REPO_ROOT
+
+.. py:data:: FIGURES_DIR
+
+.. py:data:: CARDS_DIR
+
+.. py:function:: assert_model_exact(model: geometor.model.Model) -> None
+
+   Raise ``AssertionError`` if any ``Point`` or ``Circle`` in ``model`` holds a float.
+
+
+.. py:function:: bisect_segment(model: geometor.model.Model, pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point, base_line: sympy.geometry.Line, mid_id: str, *, mid_classes: list[str] | None = None, mid_guide: bool = False) -> tuple[sympy.geometry.Point, sympy.geometry.Line]
+
+   Euclid I.10: construct exact midpoint and perpendicular bisector of ``AB``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_a: First segment endpoint.
+   :param pt_b: Second segment endpoint.
+   :param base_line: Line containing ``pt_a`` and ``pt_b``.
+   :param mid_id: Identifier assigned to the constructed midpoint.
+   :param mid_classes: Optional semantic/CSS classes for the midpoint.
+   :param mid_guide: If True, mark the midpoint as a guide point.
+
+   :returns: Tuple ``(midpoint, perpendicular_bisector_line)``.
+
+
+.. py:function:: erect_perpendicular(model: geometor.model.Model, pt: sympy.geometry.Point, ref_pt: sympy.geometry.Point, base_line: sympy.geometry.Line, name: str) -> sympy.geometry.Line
+
+   Euclid I.11: erect exact perpendicular to ``base_line`` at ``pt``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt: Foot point on ``base_line``.
+   :param ref_pt: Distinct reference point on ``base_line`` fixing the compass radius.
+   :param base_line: Line on which the perpendicular is erected.
+   :param name: Label for the scoped subconstruction.
+
+   :returns: The constructed guide perpendicular :class:`sympy.geometry.Line`.
+
+
+.. py:function:: right_angle_glyph_svg(vx: float, vy: float, ux1: float, uy1: float, ux2: float, uy2: float, size: float) -> str
+
+   Emit an SVG right-angle square path in y-down coords from math coordinates.
+
+   :param vx: Vertex x-coordinate in math space.
+   :param vy: Vertex y-coordinate in math space.
+   :param ux1: First unit ray x-component.
+   :param uy1: First unit ray y-component.
+   :param ux2: Second unit ray x-component.
+   :param uy2: Second unit ray y-component.
+   :param size: Side length of the square glyph in math units.
+
+   :returns: SVG ``<path>`` markup string.
+
+
+.. py:class:: PuzzleSpec
+
+   Metadata and callable hooks for one registered exact geometry puzzle.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: number
+      :type:  int
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: archetype
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+
+
+   .. py:attribute:: source
+      :type:  str
+
+
+   .. py:attribute:: lineage
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: build_model_fn
+      :type:  collections.abc.Callable[[], tuple[geometor.model.Model, dict[str, Any]]]
+
+
+   .. py:attribute:: verify_fn
+      :type:  collections.abc.Callable[[], dict[str, Any]]
+
+
+   .. py:attribute:: render_fn
+      :type:  collections.abc.Callable[..., dict[str, pathlib.Path]]
+
+
+.. py:function:: puzzle_solution(slug: str, *, number: int, title: str, subtitle: str, archetype: str, field: str, source: str, lineage: tuple[str, ...] = (), build_model_fn: collections.abc.Callable[[], tuple[geometor.model.Model, dict[str, Any]]], render_fn: collections.abc.Callable[..., dict[str, pathlib.Path]]) -> collections.abc.Callable[[collections.abc.Callable[[], dict[str, Any]]], collections.abc.Callable[[], dict[str, Any]]]
+
+   Register a puzzle verification function and its associated hooks.
+
+   :param slug: Unique canonical slug (e.g. ``"01_archimedes_twin_circles"``).
+   :param number: Sequential puzzle index.
+   :param title: Human-readable puzzle title.
+   :param subtitle: Short subtitle or attribution.
+   :param archetype: Constructive proof archetype classification.
+   :param field: Algebraic coordinate field description.
+   :param source: Origin credit or handle.
+   :param lineage: Tuple of classical corpus references.
+   :param build_model_fn: Callable returning ``(model, refs)``.
+   :param render_fn: Callable rendering canonical SVG and card PNG.
+
+   :returns: Decorator returning the wrapped verification function unchanged.
+
+
+.. py:function:: all_puzzles() -> dict[str, PuzzleSpec]
+
+   Return all registered puzzle specs ordered by puzzle number.
+
+
