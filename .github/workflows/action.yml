@@ -23,6 +23,7 @@ jobs:
 
           modules_repo_urls: |
             https://github.com/geometor/model.git
+            https://github.com/geometor/explorer.git
             https://github.com/geometor/puzzles.git
 
           python_version: '3.13'
